@@ -12,10 +12,10 @@ About RF24Node:
 
 The rest of this documentation is in german!
 
-[Flußplan der Software](../SW-flussplan)
+[Flußplan der Software](SW-flussplan)
 
-[Register des Nodes](../Register)
+[Register des Nodes](Register)
 
-[Mein Kommunikationsprotokoll ](../RF24-Network-Protokol)
+[Mein Kommunikationsprotokoll ](RF24-Network-Protokol)
 
 

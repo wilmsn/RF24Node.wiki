@@ -10,6 +10,6 @@ About RF24Node:
 - designed to work with a minimum of components
 - designed to be battery friendly (runs about 2 years on 2 AA Batteries)
 
-
+The rest of this documentation is in german!
 
 

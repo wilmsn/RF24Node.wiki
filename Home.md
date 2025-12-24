@@ -12,6 +12,10 @@ About RF24Node:
 
 The rest of this documentation is in german!
 
+[Node mit minimalen Bauteilen](Node_minimal)
+
+[Schaltplan Beispielnodes](Nodes_beispiele)
+
 [Flußplan der Software](SW-flussplan)
 
 [Register des Nodes](Register)

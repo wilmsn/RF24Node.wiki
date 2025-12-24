@@ -2,6 +2,8 @@ Sidebar
 
 [Home](Home)
 
+[Schaltplan](Nodes_beispiele)
+
 [Register](Register)
 
 [Zahlenformat](Zahlenformat)
